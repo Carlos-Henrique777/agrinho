@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agro Sustentável</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f4fff4;
+      color: #333;
+    }
+
+    header {
+      background: #1b5e20;
+      color: white;
+      padding: 20px;
+      position: sticky;
+      top: 0;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    nav h1 {
+      font-size: 2rem;
+    }
+
+    nav ul {
+      display: flex;
+      gap: 20px;
+      list-style: none;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #a5d6a7;
+    }
+
+    .hero {
+      height: 90vh;
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+      url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6?q=80&w=1400');
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+      padding: 20px;
+    }
+
+    .hero-content {
+      max-width: 700px;
+    }
+
+    .hero h2 {
+      font-size: 3.5rem;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      background: #4caf50;
+      color: white;
+      padding: 15px 30px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #388e3c;
+    }
+
+    section {
+      padding: 80px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 40px;
+      color: #1b5e20;
+      font-size: 2.5rem;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+    }
+
+    .card h3 {
+      color: #2e7d32;
+      margin-bottom: 15px;
+    }
+
+    .noticias {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .noticia {
+      background: white;
+      padding: 20px;
+      border-left: 8px solid #2e7d32;
+      border-radius: 10px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    }
+
+    .contato {
+      background: #1b5e20;
+      color: white;
+      border-radius: 20px;
+      padding: 50px;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    input,
+    textarea {
+      padding: 15px;
+      border: none;
+      border-radius: 10px;
+      font-size: 1rem;
+    }
+
+    footer {
+      background: #0d3b12;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+    }
+
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      .hero h2 {
+        font-size: 2.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <h1>🌱 Agro Sustentável</h1>
+
+      <ul>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#dicas">Dicas</a></li>
+        <li><a href="#noticias">Notícias</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Construindo um futuro mais verde</h2>
+      <p>
+        Descubra práticas agrícolas sustentáveis que ajudam o meio ambiente e aumentam a produtividade.
+      </p>
+
+      <button class="btn" onclick="mostrarMensagem()">
+        Saiba Mais
+      </button>
+    </div>
+  </section>
+
+  <section id="sobre">
+    <h2>Sobre o Projeto</h2>
+
+    <p>
+      O Agro Sustentável é um portal criado para divulgar informações sobre agricultura responsável, preservação ambiental e inovação no campo. Nosso objetivo é incentivar produtores, estudantes e comunidades a adotarem práticas mais sustentáveis.
+    </p>
+  </section>
+
+  <section id="dicas">
+    <h2>Dicas Sustentáveis</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h3>💧 Economia de Água</h3>
+        <p>
+          Utilize sistemas de irrigação inteligentes para reduzir desperdícios.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>☀️ Energia Solar</h3>
+        <p>
+          A energia renovável reduz custos e ajuda o meio ambiente.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>🌾 Rotação de Culturas</h3>
+        <p>
+          Essa técnica melhora a qualidade do solo e evita pragas.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="noticias">
+    <h2>Notícias do Agro</h2>
+
+    <div class="noticias">
+      <div class="noticia">
+        <p>🌱 Agricultura regenerativa cresce no Brasil.</p>
+      </div>
+
+      <div class="noticia">
+        <p>🚜 Tecnologia sustentável aumenta a produtividade no campo.</p>
+      </div>
+
+      <div class="noticia">
+        <p>♻️ Compostagem ajuda pequenos produtores rurais.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato">
+    <div class="contato">
+      <h2 style="color:white;">Contato</h2>
+
+      <form>
+        <input type="text" placeholder="Seu nome" required>
+
+        <input type="email" placeholder="Seu e-mail" required>
+
+        <textarea rows="5" placeholder="Sua mensagem"></textarea>
+
+        <button class="btn" type="submit">
+          Enviar
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Agro Sustentável - Todos os direitos reservados.</p>
+  </footer>
+
+  <script>
+    function mostrarMensagem() {
+      alert('Bem-vindo ao Agro Sustentável! 🌱');
+    }
+  </script>
+
+</body>
+</html>
